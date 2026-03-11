@@ -1,0 +1,33 @@
+
+.carousel-img {
+    height: 300px;
+    object-fit: cover;
+}
+
+.carouselExampleFade {
+    height: 3900px !important;
+}
+.navbar{
+    background: linear-gradient(90deg, yellow, green, red)
+}
+
+body{
+    background-color: rgb(202, 236, 48);
+}
+
+.card-img-top{
+    height: 300px;
+}
+
+.card{
+    height: 500px;
+    background-color: rgb(37, 228, 69);
+}
+
+.head{
+    background-color: aquamarine;
+}
+
+.Succsesstitle{
+    text-align: center;
+}
