@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <h1>My Button Page</h1>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="script" href="main.jds">
+    <script>
+        function changeColor(){
+    document.body.style.backgroundColor = "teal"    
+        }
+        function ShowDate(){
+        document.getElementById("showdate2").innerHTML = Date();
+        }
+
+        function addimage(){
+            const addedimage = document.createElement("img");
+            addedimage.src = "Oip.jpg";
+            addedimage.width = 300;
+
+            document.getElementById("imageinsert").appendChild(addedimage);
+        }
+
+        function deleteimage(){
+            image = document.getElementById("imageinsert");
+            if(image){
+                image.remove();
+            }
+        }
+    </script>
+</head>
+<body>
+    <button id="button1" onclick="changeColor()">Click Me</button>
+    <button onclick="ShowDate()">Show Date</button>
+    <p id="showdate2" >Click the button to show the date</p>  
+    <button onclick="addimage()">Click Here MUAHAHAHA!!!</button>
+    <button onclick="deleteimage()">Deleteimage</button>
+    <div id="imageinsert"></div>
+</body>
+</html>

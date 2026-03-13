@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+    <script>
+        var words = ["baseball","learning","fun"];
+
+        var word = words[Math.floor(Math.random() * words.length)];
+
+        var awnserArray = [];
+
+        for (var i = 0; i < word.length;i++){
+            awnserArray[i] = "_";
+        }
+
+        var remainingLetters = word.length;
+        
+        while(remainingLetters > 0){ 
+            alert(awnserArray.join(" "));
+            var guess = prompt("Guess a letter");
+            if(guess === null){
+                break;
+            }
+            else if(guess.length !== 1){
+                alert("Please Enter a single letter!");
+            }
+            else{
+                guess = guess.toLowerCase();
+
+                for (var j = 0; j < word.length; j++){
+                    if (word[j] === guess){
+                        awnserArray[j] = guess;
+                        remainingLetters--;
+
+                    }
+
+
+
+                }
+            }
+        }
+        alert(awnserArray.join(" "));
+        alert("Good Job!!! The Awnser Was "+word);
+
+    </script>
+
+        <h1 class="clickhere">CLICK HERE</h1>
+    <P></P>
+    <a href="../navigationpage.html">Navigation page</a>
+</body>
+</html>
